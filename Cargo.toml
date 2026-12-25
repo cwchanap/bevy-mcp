@@ -4,3 +4,7 @@ members = [
   "fixtures/full-app",
 ]
 resolver = "3"
+
+# Keep file/line backtraces while reducing development target size.
+[profile.dev]
+debug = "line-tables-only"
